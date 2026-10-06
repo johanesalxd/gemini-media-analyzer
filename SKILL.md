@@ -79,7 +79,7 @@ Use an explicit model:
 
 ```bash
 uv run python gemini_media_analyzer.py analyze ./clip.mp4 \
-  --model gemini-3.5-flash \
+  --model gemini-3.8-flash \
   --json
 ```
 
@@ -144,7 +144,7 @@ Normal successful output is JSON with this shape:
     "limitations": [],
     "safety_blocks": []
   },
-  "model": "gemini-3.5-flash"
+  "model": "gemini-3.8-flash"
 }
 ```
 

@@ -22,7 +22,7 @@ from typing import Any, Literal
 
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
-_DEFAULT_MODEL = "gemini-3.5-flash"
+_DEFAULT_MODEL = "gemini-3.8-flash"
 _DEFAULT_TIMEOUT_SECONDS = 300
 _POLL_INTERVAL_SECONDS = 2
 _SUPPORTED_MEDIA_PREFIXES = ("audio/", "video/", "image/")

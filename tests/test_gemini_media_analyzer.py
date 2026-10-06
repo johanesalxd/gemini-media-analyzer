@@ -8,6 +8,10 @@ import pytest
 import gemini_media_analyzer as gma
 
 
+def test_default_model_is_gemini_38_flash():
+    assert gma._DEFAULT_MODEL == "gemini-3.8-flash"
+
+
 def make_valid_response_text() -> str:
     return json.dumps(
         {

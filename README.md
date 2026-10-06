@@ -47,7 +47,7 @@ Optional model:
 
 ```bash
 uv run python gemini_media_analyzer.py analyze ./clip.mp4 \
-  --model gemini-3.5-flash \
+  --model gemini-3.8-flash \
   --json
 ```
 
@@ -111,7 +111,7 @@ Uploaded Gemini Files API media is deleted by default after analysis. Use `--kee
     "limitations": [],
     "safety_blocks": []
   },
-  "model": "gemini-3.5-flash"
+  "model": "gemini-3.8-flash"
 }
 ```
 
